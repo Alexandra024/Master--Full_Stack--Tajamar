@@ -1,33 +1,33 @@
-constructor(private model: Model, private state: SharedState,​
+constructor(private model: Model, private state: SharedState,
 
-  private errorHandler: ErrorHandler) { }​
+  private errorHandler: ErrorHandler) { }
 
-  getProduct(key: ProductId): Product | undefined {​
+  getProduct(key: ProductId): Product | undefined {
 
-    return this.model.getProduct(key);​
+    return this.model.getProduct(key);
 
-  }​
+  }
 
-​
 
-deleteProduct(key?: ProductId) {​
 
-    if (key != undefined) {​
+deleteProduct(key?: ProductId) {
 
-      this.model.deleteProduct(key).subscribe({​
+    if (key != undefined) {
 
-                error: error => {​
+      this.model.deleteProduct(key).subscribe({
 
-                    console.error("Error deleting product", error);​
+                error: error => {
 
-                    this.errorHandler.handleError(error);​
+                    console.error("Error deleting product", error);
 
-                }​
+                    this.errorHandler.handleError(error);
 
-            });​
+                }
 
-​
+            });
 
-    }​
 
-  }​
+
+    }
+
+  }
