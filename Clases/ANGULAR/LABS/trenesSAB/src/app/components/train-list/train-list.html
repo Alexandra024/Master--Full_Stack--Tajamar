@@ -1,0 +1,76 @@
+<input type="text" [(ngModel)]="searchText" placeholder="Buscar tren" aria-label="Buscar tren" />
+
+<br /><br />
+
+@if (filteredTrains.length > 0) {
+
+	<table>
+		<thead>
+			<tr>
+				<th>Nombre</th>
+				<th>Salida</th>
+				<th>Destino</th>
+				<th>Estado</th>
+				<th>Acciones</th>
+			</tr>
+		</thead>
+
+		<tbody>
+
+			@for (train of paginatedTrains; track train.id) {
+
+			<tr appHighlight>
+
+				<td>{{ train.name | trainName }}</td>
+
+				<td>
+					{{ train.departure | date:'dd/MM/yyyy HH:mm' }}
+				</td>
+
+				<td>
+					{{ train.destination | uppercase }}
+				</td>
+
+				<td>
+
+					<span [ngClass]="{
+								'on-time': (train.departure | trainStatus) === 'On Time',
+								'departed': (train.departure | trainStatus) === 'Departed'
+							}" [ngStyle]="{
+								'font-weight':
+									(train.departure | trainStatus) === 'On Time'
+										? 'bold'
+										: 'normal'
+							}">
+						{{ train.departure | trainStatus }}
+					</span>
+
+				</td>
+
+				<td>
+					<button (click)="editTrain(train)">
+						Editar
+					</button>
+
+					<button (click)="deleteTrain(train.id)">
+						Eliminar
+					</button>
+				</td>
+
+			</tr>
+
+			}
+
+		</tbody>
+
+	</table>
+
+	<br />
+
+	<!-- // boton para paginatedTrains -->
+
+} @else {
+
+	<p>No se encontraron trenes.</p>
+
+}

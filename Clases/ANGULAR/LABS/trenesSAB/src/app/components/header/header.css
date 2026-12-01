@@ -1,0 +1,14 @@
+.app-header-clean {
+background-color: #ffffff;
+color: #0f172a;
+padding: 1.25rem 1.75rem;
+border-bottom: 1px solid #e2e8f0;
+border-left: 5px solid #2563eb;
+box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.app-header-clean h1 {
+margin: 0;
+font-size: 1.5rem;
+font-weight: 600;
+}

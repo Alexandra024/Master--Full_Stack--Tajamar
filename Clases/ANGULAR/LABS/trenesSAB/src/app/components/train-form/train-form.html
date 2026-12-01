@@ -1,0 +1,17 @@
+<h2>Agregar Tren</h2>
+
+<label>Nombre</label>
+
+<input [(ngModel)]="train.name">
+
+<label>Salida</label>
+
+<input type="datetime-local" [(ngModel)]="train.departure">
+
+<label>Destino</label>
+
+<input [(ngModel)]="train.destination">
+
+<button (click)="saveTrain()">
+	Guardar
+</button>
