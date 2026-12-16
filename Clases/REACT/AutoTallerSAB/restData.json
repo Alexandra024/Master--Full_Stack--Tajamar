@@ -1,0 +1,65 @@
+{
+	"vehicles": [
+		{
+			"id": 1,
+			"plate": "4821MKL",
+			"model": "Toyota Corolla 1.8 Hybrid",
+			"ownerName": "Carlos Mendoza"
+		},
+		{
+			"id": 2,
+			"plate": "9104JTR",
+			"model": "Volkswagen Golf 1.5 TSI",
+			"ownerName": "Lucía Navarro"
+		},
+		{
+			"id": 3,
+			"plate": "2756LBC",
+			"model": "Seat León 2.0 TDI",
+			"ownerName": "Javier Ortega"
+		},
+		{
+			"id": 4,
+			"plate": "6390HDV",
+			"model": "Renault Clio 1.0 TCe",
+			"ownerName": "Elena Vargas"
+		}
+	],
+	"repairs": [
+		{
+			"id": 101,
+			"vehicleId": 1,
+			"description": "Cambio de aceite, filtro de aceite y revisión de frenos delanteros",
+			"cost": 185.5,
+			"status": "COMPLETED"
+		},
+		{
+			"id": 102,
+			"vehicleId": 2,
+			"description": "Sustitución de pastillas y discos de freno traseros",
+			"cost": 320.0,
+			"status": "IN_PROGRESS"
+		},
+		{
+			"id": 103,
+			"vehicleId": 3,
+			"description": "Diagnóstico de testigo motor y limpieza de válvula EGR",
+			"cost": 240.75,
+			"status": "PENDING"
+		},
+		{
+			"id": 104,
+			"vehicleId": 1,
+			"description": "Alineación de dirección y equilibrado de las cuatro ruedas",
+			"cost": 78.0,
+			"status": "PENDING"
+		},
+		{
+			"id": 105,
+			"vehicleId": 4,
+			"description": "Cambio de batería y carga de aire acondicionado",
+			"cost": 210.0,
+			"status": "COMPLETED"
+		}
+	]
+}
