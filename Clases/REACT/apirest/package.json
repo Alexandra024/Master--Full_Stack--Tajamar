@@ -30,12 +30,6 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.75.0",
     "vite": "^8.4.3"
-  },
-	"scripts": {
+  }
 
-  "dev": "vite",
-
-  "json": "json-server --watch restData.json --port 3500"
-
-	}
 }
